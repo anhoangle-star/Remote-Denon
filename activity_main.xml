@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="14dp">
+
+        <!-- Remote Body -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxWidth="380dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_remote_body"
+            android:paddingHorizontal="18dp"
+            android:paddingVertical="20dp">
+
+            <!-- Top Row: IR LED indicator + Power -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <Button
+                    android:id="@+id/btnPower"
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/btn_denon_power"
+                    android:text="PWR"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Sẵn sàng phát IR"
+                    android:textColor="#8E8E93"
+                    android:textSize="11sp"
+                    android:gravity="center"
+                    android:paddingHorizontal="8dp" />
+
+                <Button
+                    android:id="@+id/btnSleep"
+                    android:layout_width="58dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/btn_denon_dark"
+                    android:text="SLEEP"
+                    android:textColor="#E5E5EA"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <!-- Brand Header -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="D E N O N"
+                android:textColor="#E5E5EA"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.22"
+                android:gravity="center"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="M10E SYSTEM REMOTE CONTROLLER"
+                android:textColor="#8E8E93"
+                android:textSize="9sp"
+                android:letterSpacing="0.15"
+                android:gravity="center"
+                android:layout_marginBottom="14dp" />
+
+            <!-- SOURCE / INPUT SECTION -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SOURCE / FUNCTION"
+                android:textColor="#AEAEB2"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="6dp" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:alignmentMode="alignMargins"
+                android:useDefaultMargins="true">
+
+                <Button android:id="@+id/btnSrcCd" style="@style/DenonSmallBtn" android:text="CD" />
+                <Button android:id="@+id/btnSrcTuner" style="@style/DenonSmallBtn" android:text="TUNER" />
+                <Button android:id="@+id/btnSrcMd" style="@style/DenonSmallBtn" android:text="MD/TAPE" />
+                <Button android:id="@+id/btnSrcAux" style="@style/DenonSmallBtn" android:text="AUX" />
+                <Button android:id="@+id/btnBand" style="@style/DenonSmallBtn" android:text="BAND" />
+                <Button android:id="@+id/btnMode" style="@style/DenonSmallBtn" android:text="MODE" />
+            </GridLayout>
+
+            <!-- Divider -->
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#3A3A3C" android:layout_marginVertical="12dp" />
+
+            <!-- CD / TRANSPORT CONTROLS -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CD / PLAYBACK"
+                android:textColor="#AEAEB2"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button android:id="@+id/btnPrev" style="@style/DenonTransportBtn" android:text="⏮" />
+                <Button android:id="@+id/btnPlay" style="@style/DenonTransportBtn" android:text="▶" />
+                <Button android:id="@+id/btnPause" style="@style/DenonTransportBtn" android:text="⏸" />
+                <Button android:id="@+id/btnStop" style="@style/DenonTransportBtn" android:text="⏹" />
+                <Button android:id="@+id/btnNext" style="@style/DenonTransportBtn" android:text="⏭" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="8dp">
+
+                <Button android:id="@+id/btnRew" style="@style/DenonSmallBtn" android:layout_width="0dp" android:layout_weight="1" android:text="⏪ REW" android:layout_marginEnd="4dp" />
+                <Button android:id="@+id/btnFwd" style="@style/DenonSmallBtn" android:layout_width="0dp" android:layout_weight="1" android:text="FWD ⏩" android:layout_marginHorizontal="4dp" />
+                <Button android:id="@+id/btnOpenClose" style="@style/DenonSmallBtn" android:layout_width="0dp" android:layout_weight="1" android:text="⏏ EJECT" android:layout_marginStart="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="8dp">
+
+                <Button android:id="@+id/btnRepeat" style="@style/DenonSmallBtn" android:layout_width="0dp" android:layout_weight="1" android:text="REPEAT" android:layout_marginEnd="4dp" />
+                <Button android:id="@+id/btnRandom" style="@style/DenonSmallBtn" android:layout_width="0dp" android:layout_weight="1" android:text="RANDOM" android:layout_marginHorizontal="4dp" />
+                <Button android:id="@+id/btnDisplay" style="@style/DenonSmallBtn" android:layout_width="0dp" android:layout_weight="1" android:text="DISPLAY" android:layout_marginStart="4dp" />
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#3A3A3C" android:layout_marginVertical="12dp" />
+
+            <!-- TUNING / MENU & VOLUME -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Left: Sound & Menu -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingEnd="8dp">
+
+                    <Button android:id="@+id/btnSdb" style="@style/DenonSmallBtn" android:layout_width="match_parent" android:text="SDB / TONE" android:layout_marginBottom="6dp" />
+                    <Button android:id="@+id/btnMute" style="@style/DenonSmallBtn" android:layout_width="match_parent" android:text="MUTE" android:layout_marginBottom="6dp" />
+                    <Button android:id="@+id/btnClock" style="@style/DenonSmallBtn" android:layout_width="match_parent" android:text="CLOCK / TIMER" />
+                </LinearLayout>
+
+                <!-- Center: Preset / Tuning Pad -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingHorizontal="4dp">
+
+                    <Button android:id="@+id/btnTuneUp" android:layout_width="56dp" android:layout_height="40dp" android:background="@drawable/btn_denon_dark" android:text="CH ▲" android:textColor="#FFFFFF" android:textSize="11sp" />
+                    <Button android:id="@+id/btnEnter" android:layout_width="64dp" android:layout_height="44dp" android:layout_marginVertical="6dp" android:background="@drawable/btn_denon_round" android:text="SET" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnTuneDown" android:layout_width="56dp" android:layout_height="40dp" android:background="@drawable/btn_denon_dark" android:text="CH ▼" android:textColor="#FFFFFF" android:textSize="11sp" />
+                </LinearLayout>
+
+                <!-- Right: MASTER VOLUME -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingStart="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="VOLUME"
+                        android:textColor="#AEAEB2"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="4dp" />
+
+                    <Button
+                        android:id="@+id/btnVolUp"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/btn_denon_accent"
+                        android:text="+"
+                        android:textColor="#FFFFFF"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp" />
+
+                    <Button
+                        android:id="@+id/btnVolDown"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/btn_denon_accent"
+                        android:text="−"
+                        android:textColor="#FFFFFF"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#3A3A3C" android:layout_marginVertical="12dp" />
+
+            <!-- NUMPAD 0-9 + +10 -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="4"
+                android:useDefaultMargins="true">
+
+                <Button android:id="@+id/btnNum1" style="@style/DenonNumBtn" android:text="1" />
+                <Button android:id="@+id/btnNum2" style="@style/DenonNumBtn" android:text="2" />
+                <Button android:id="@+id/btnNum3" style="@style/DenonNumBtn" android:text="3" />
+                <Button android:id="@+id/btnNum4" style="@style/DenonNumBtn" android:text="4" />
+                <Button android:id="@+id/btnNum5" style="@style/DenonNumBtn" android:text="5" />
+                <Button android:id="@+id/btnNum6" style="@style/DenonNumBtn" android:text="6" />
+                <Button android:id="@+id/btnNum7" style="@style/DenonNumBtn" android:text="7" />
+                <Button android:id="@+id/btnNum8" style="@style/DenonNumBtn" android:text="8" />
+                <Button android:id="@+id/btnNum9" style="@style/DenonNumBtn" android:text="9" />
+                <Button android:id="@+id/btnNum0" style="@style/DenonNumBtn" android:text="0" />
+                <Button android:id="@+id/btnNumPlus10" style="@style/DenonNumBtn" android:text="+10" />
+                <Button android:id="@+id/btnClear" style="@style/DenonNumBtn" android:text="CLR" />
+            </GridLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Giao thức Denon/Sharp 15-bit (38kHz) • Mã lệnh có thể tinh chỉnh trong MainActivity.kt"
+                android:textColor="#636366"
+                android:textSize="9sp"
+                android:gravity="center" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
